@@ -10,4 +10,3 @@ Auf unserer [offiziellen Website](https://www.sv-dresden-striesen.de/) findest d
 - **Interesse am Jugendschach?** [Jugendseite](https://www.sv-dresden-striesen.de/jugend)
 - **Beiträge zur Website:** [Content Creator Guide](https://github.com/Schachverein-Dresden-Striesen/Schachverein-Dresden-Striesen.github.io/blob/website/CONTENT-GUIDE.md)
 - **Technische Beiträge oder Fehler melden:** [Website-Repository und Issues](https://github.com/Schachverein-Dresden-Striesen/Schachverein-Dresden-Striesen.github.io)
-- **Website-Team:** [Maintainer auf GitHub](https://github.com/Schachverein-Dresden-Striesen/Schachverein-Dresden-Striesen.github.io/people)
